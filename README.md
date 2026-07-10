@@ -5,13 +5,13 @@ Aplicación de escritorio en Python realizada en la materia **Procesamiento de I
 ## Vista previa
 
 <p align="center">
-  <img src="imgs/test/git/CapApp1.png" width="48%">
-  <img src="imgs/test/git/CapApp2.png" width="48%">
+  <img src="https://raw.githubusercontent.com/Adrij0301/procesamiento-imagenes-digitales/main/img/test/git/CapApp1.png" width="48%">
+  <img src="https://raw.githubusercontent.com/Adrij0301/procesamiento-imagenes-digitales/main/img/test/git/CapApp2.png" width="48%">
 </p>
 
 <p align="center">
-  <img src="imgs/test/git/CapApp3.png" width="48%">
-  <img src="imgs/test/git/CapApp4.png" width="48%">
+  <img src="https://raw.githubusercontent.com/Adrij0301/procesamiento-imagenes-digitales/main/img/test/git/CapApp3.png" width="48%">
+  <img src="https://raw.githubusercontent.com/Adrij0301/procesamiento-imagenes-digitales/main/img/test/git/CapApp4.png" width="48%">
 </p>
 
 ## Funcionalidades
